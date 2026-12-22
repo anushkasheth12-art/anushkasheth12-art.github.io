@@ -15,8 +15,7 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 .hand{font-family:'Caveat',cursive}
 .q{font-family:'Quicksand',sans-serif;font-weight:700}
 @media (max-width:1100px){.wrap{padding:0 32px!important}.g12{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}.g12 *{grid-column:auto!important;text-align:left!important}.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hxl{font-size:clamp(56px,13vw,120px)!important}.collage{height:460px!important;max-width:560px;width:100%}}
-@media (max-width:640px){.wrap{padding:0 20px!important}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}.hxl{font-size:clamp(44px,14vw,64px)!important}.hl{font-size:36px!important}.hm{font-size:28px!important}.navlinks a:not(.cv){display:none!important}.menu{display:inline-flex!important}.tl{grid-template-columns:64px minmax(0,1fr)!important;gap:12px!important}.s220{width:96px!important;height:96px!important}.collage{height:380px!important}.collage div:first-child{width:200px!important}.collage [data-picture-slot]{width:170px!important;height:210px!important;top:170px!important}.pad{padding:22px!important}}
-@media (max-width:640px){.navlinks.open{width:100%}.navlinks.open a{display:inline-block!important}}
+@media (max-width:640px){.wrap{padding:0 20px!important}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}.hxl{font-size:clamp(44px,14vw,64px)!important}.hl{font-size:36px!important}.hm{font-size:28px!important}.navlinks{display:none!important}.navlinks.open{display:flex!important;width:100%;padding-top:8px}.menu{display:inline-flex!important}.tl{grid-template-columns:64px minmax(0,1fr)!important;gap:12px!important}.s220{width:96px!important;height:96px!important}.collage{height:380px!important}.collage div:first-child{width:200px!important}.collage [data-picture-slot]{width:170px!important;height:210px!important;top:170px!important}.pad{padding:22px!important}}
 [data-picture-slot]{text-align:center}
 </style>
 <link rel="stylesheet" href="anim.css">
@@ -24,15 +23,15 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 <body>
 <div style="background:#F7F5F0;color:#1D2A33;font-family:'Inter',sans-serif;width:100%">
 <div class="wrap" style="max-width:1440px;margin:0 auto;padding:0 56px;box-sizing:border-box">
-<nav style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0">
+<nav style="position:sticky;top:0;z-index:100;background:rgba(247,245,240,.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:20px 0">
 <a href="index.html" style="display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border:1.5px solid #1D2A33;border-radius:12px;transform:rotate(-2deg)"><img src="anushka.webp" alt="Anushka Sheth" style="width:36px;height:36px;border-radius:50%;object-fit:cover"><span class="hand" style="font-size:26px">anushka</span></a>
+<button type="button" class="menu" aria-expanded="false" aria-label="Open menu" style="display:none;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid #1D2A33;border-radius:50%;background:#FFFFFF;font:700 16px Quicksand,sans-serif;color:#1D2A33">Menu <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 1h16M1 6h16M1 11h16" stroke="#1D2A33" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></button>
 <div class="navlinks" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:'Quicksand',sans-serif;font-weight:700;font-size:16px">
-<button type="button" class="menu" aria-expanded="false" aria-label="Open menu" style="display:none;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid #1D2A33;border-radius:50%;background:#FFFFFF;font:700 16px Quicksand,sans-serif;color:#1D2A33">menu <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 1h16M1 6h16M1 11h16" stroke="#1D2A33" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></button>
-<a href="index.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-3deg)">home</a>
-<a href="work.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(2deg)">works</a>
-<a href="about.html" aria-current="page" style="padding:10px 22px;background:#D6E8F4;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-1deg)">about</a>
-<a href="contact.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(3deg)">contact</a>
-<a href="#" class="cv" style="padding:10px 22px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-2deg)">CV + pdf</a>
+<a href="index.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-3deg)">Home</a>
+<a href="work.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(2deg)">Works</a>
+<a href="about.html" aria-current="page" style="padding:10px 22px;background:#D6E8F4;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-1deg)">About</a>
+<a href="contact.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(3deg)">Contact</a>
+<a href="AnushkaSheth_Resume_2026.pdf" target="_blank" rel="noopener" class="cv" style="padding:10px 22px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-2deg)">CV</a>
 </div>
 </nav>
 
@@ -40,16 +39,16 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 <div style="grid-column:span 7;display:flex;flex-direction:column;gap:18px">
 <p class="hand hm" style="margin:0;font-size:36px;color:#2F6F9C">a little about me</p>
 <h1 class="q hxl" style="margin:0;font-size:112px;line-height:.92;color:#3E82B3">Hello, I'm Anushka</h1>
-<p style="margin:0;font-size:20px;line-height:1.6;color:#3C4A54">I'm a 3rd-year Product Design student at MIT School of Design, Pune. I like solving real-world problems through human-centred design, and I try to create solutions that are functional, intuitive and easy to use.</p>
+<p style="margin:0;font-size:20px;line-height:1.6;color:#3C4A54">I'm a final-year Product Design student who enjoys understanding problems and finding practical ways to solve them. I believe good design is not just about how something looks, but how well it works for people. With experience in design thinking, 3D CAD modelling, prototyping, and testing, I try to create products that are functional, intuitive, and easy to use. I'm always open to learning new things, exploring ideas, and improving the way I design.</p>
 <p style="margin:0;font-size:20px;line-height:1.6;color:#3C4A54">Outside the studio I swim, play badminton, travel and draw. I speak English, Hindi and Marathi.</p>
 <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
-<a href="#" style="padding:16px 30px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:999px;font-weight:600">download my CV ↓</a>
+<a href="AnushkaSheth_Resume_2026.pdf" target="_blank" rel="noopener" style="padding:16px 30px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:999px;font-weight:600">download my CV ↓</a>
 <a href="contact.html" style="padding:16px 30px;border:1.5px solid #1D2A33;border-radius:999px;font-weight:600">say hello →</a>
 </div>
 </div>
 <div class="collage" style="grid-column:span 5;position:relative;height:560px">
-<div style="position:absolute;left:0;top:20px;width:300px;transform:rotate(-5deg);background:#FFFFFF;padding:12px 12px 44px;box-shadow:0 10px 30px rgba(29,42,51,.14)"><img src="anushka.webp" alt="Anushka Sheth" style="width:100%;aspect-ratio:1;object-fit:cover;display:block"><p class="hand" style="margin:10px 0 0;text-align:center;font-size:24px">hi!</p></div>
-<img src="anushka-balcony.webp" alt="Anushka on a heritage balcony in Pune" loading="lazy" style="position:absolute;right:0;top:220px;width:260px;height:300px;transform:rotate(5deg);background:#E3EEF5;border:12px solid #FFFFFF;box-shadow:0 10px 30px rgba(29,42,51,.14);display:block;object-fit:cover;object-position:center 30%">
+<div style="position:absolute;left:0;top:20px;width:300px;transform:rotate(-5deg);background:#FFFFFF;padding:12px 12px 44px;box-shadow:0 10px 30px rgba(29,42,51,.14)"><img src="anushka-about.jpg" alt="Anushka Sheth" style="width:100%;aspect-ratio:1;object-fit:cover;object-position:center 20%;display:block"><p class="hand" style="margin:10px 0 0;text-align:center;font-size:24px">hi!</p></div>
+<img src="anushka-balcony.jpg" alt="Anushka on a heritage balcony in Pune" loading="lazy" style="position:absolute;right:0;top:220px;width:260px;height:300px;transform:rotate(5deg);background:#E3EEF5;border:12px solid #FFFFFF;box-shadow:0 10px 30px rgba(29,42,51,.14);display:block;object-fit:cover;object-position:center 30%">
 </div>
 </section>
 
@@ -60,37 +59,48 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 </div>
 <div style="grid-column:span 8">
 <div class="tl" style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
-<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2021</p>
-<div><p class="q" style="margin:0 0 4px;font-size:24px">SSC, MSGGV, Pune</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">Finished school.</p></div>
+<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2023–2027</p>
+<div><p class="q" style="margin:0 0 4px;font-size:24px">Bachelor of Product Design</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">MIT School of Design, Alandi</p></div>
 </div>
 
 <div class="tl" style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
 <p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2023</p>
-<div><p class="q" style="margin:0 0 4px;font-size:24px">HSC, Abasaheb Garware College, Pune</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">Chose to study design.</p></div>
+<div><p class="q" style="margin:0 0 4px;font-size:24px">HSC</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">Abasaheb Garware College, Pune</p></div>
 </div>
 
 <div class="tl" style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
-<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2023 →</p>
-<div><p class="q" style="margin:0 0 4px;font-size:24px">B.Des Product Design, MIT School of Design</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">First studio projects in form, CAD, model making and research.</p></div>
+<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2021</p>
+<div><p class="q" style="margin:0 0 4px;font-size:24px">SSC</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">MSGGV, Pune</p></div>
 </div>
 
-<div class="tl" style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
-<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">2026</p>
-<div><p class="q" style="margin:0 0 4px;font-size:24px">Systems and circular design</p><p style="margin:0;font-size:16px;line-height:1.55;color:#3C4A54">Smart Hygiene &amp; Sanitation, Waste2Fuel and CMF for luxury yachts.</p></div>
 </div>
+</section>
 
-<div class="tl" style="display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
-<p class="hand hm" style="margin:0;font-size:34px;color:#3E82B3">now</p>
-<div><p class="q" style="margin:0 0 4px;font-size:24px">3rd year, looking for internships</p></div>
+<section class="g12" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px;padding:72px 0;border-top:1.5px dashed #9AAAB5">
+<div style="grid-column:span 4;display:flex;flex-direction:column;gap:12px">
+<p class="hand" style="margin:0;font-size:30px;color:#2F6F9C">where I've worked</p>
+<h2 class="q hl" style="margin:0;font-size:48px;line-height:1.05">Experience</h2>
 </div>
-
+<div style="grid-column:span 8">
+<div class="tl" style="display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1.5px dashed #9AAAB5">
+<p class="hand hm" style="margin:0;font-size:30px;color:#3E82B3">Aug 2026 – Present</p>
+<div>
+<p class="q" style="margin:0 0 4px;font-size:24px">Product Design Intern</p>
+<p style="margin:0 0 12px;font-weight:600;font-size:16px;color:#2F6F9C">Tarka Design Studio, Pune</p>
+<ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:1.55;color:#3C4A54">
+<li>Conducted design research and explored concepts to identify user needs and develop practical design solutions.</li>
+<li>Contributed to product design development through sketching, 3D modelling, and design visualisation.</li>
+<li>Gained hands-on experience in the product design process, from initial concept exploration to developing functional and user-focused solutions.</li>
+</ul>
+</div>
+</div>
 </div>
 </section>
 
 <section class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:72px 0;border-top:1.5px dashed #9AAAB5">
 <div style="display:flex;flex-direction:column;gap:14px"><h3 class="q" style="margin:0;font-size:28px">Skills</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Design thinking</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Prototyping</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Model making</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Form development</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">CAD modelling</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Observation studies</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Research</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Ideation &amp; sketching</span></div></div>
 <div style="display:flex;flex-direction:column;gap:14px"><h3 class="q" style="margin:0;font-size:28px">Tools</h3><div style="display:flex;flex-wrap:wrap;gap:8px"><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Figma</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Rhinoceros</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">SolidWorks</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Blender</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">KeyShot</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Photoshop</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px;font-size:14px;font-weight:500">Illustrator</span></div></div>
-<div style="display:flex;flex-direction:column;gap:14px"><h3 class="q" style="margin:0;font-size:28px">Find me on</h3><div style="display:flex;flex-direction:column;gap:10px;font-size:18px"><a href="#">Behance ↗</a><a href="#">LinkedIn ↗</a></div></div>
+<div style="display:flex;flex-direction:column;gap:14px"><h3 class="q" style="margin:0;font-size:28px">Find me on</h3><div style="display:flex;flex-direction:column;gap:10px;font-size:18px"><a href="https://www.behance.net/anushkasheth3" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.linkedin.com/in/anushka-sheth-344232326" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
 </section>
 <section style="padding:88px 0;border-top:1.5px dashed #9AAAB5;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px">
 <p class="hand" style="margin:0;font-size:32px;color:#2F6F9C">got an idea?</p>
@@ -100,7 +110,7 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 </section>
 <footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:32px 0 48px;border-top:1.5px dashed #9AAAB5;font-size:15px">
 <span class="hand" style="font-size:28px">anushka</span>
-<div style="display:flex;gap:24px;flex-wrap:wrap"><a href="#">Behance</a><a href="#">LinkedIn</a><a href="mailto:anushkasheth12@gmail.com">anushkasheth12@gmail.com</a></div>
+<div style="display:flex;gap:24px;flex-wrap:wrap"><a href="https://www.behance.net/anushkasheth3" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/anushka-sheth-344232326" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:anushkasheth12@gmail.com">anushkasheth12@gmail.com</a></div>
 <span>Pune, India · <span class="ist">IST</span> · ©2026</span>
 </footer>
 
@@ -110,7 +120,7 @@ a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
 document.querySelectorAll('form[action^="mailto:"]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var b='From: '+d.get('name')+' <'+d.get('email')+'>\n\n'+d.get('message');location.href='mailto:anushkasheth12@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+d.get('name'))+'&body='+encodeURIComponent(b);var n=f.querySelector('.sent');if(!n){n=document.createElement('p');n.className='sent hand';n.style.cssText='margin:0;font-size:22px;color:#2F6F9C';f.appendChild(n);}n.textContent='Opening your email app. If nothing opens, write to anushkasheth12@gmail.com';});});
 document.querySelectorAll('.ist').forEach(function(e){e.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST';});
 var fb=document.querySelectorAll('[data-filter]');fb.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.filter;fb.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on);x.style.background=on?'#1D2A33':'#FFFFFF';x.style.color=on?'#F7F5F0':'#1D2A33';});document.querySelectorAll('[data-cat]').forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});});});
-document.querySelectorAll('.menu').forEach(function(b){b.addEventListener('click',function(){var n=b.closest('.navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});});
+document.querySelectorAll('.menu').forEach(function(b){b.addEventListener('click',function(){var n=b.closest('nav').querySelector('.navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});});
 </script>
 <script src="anim.js"></script>
 </body>

@@ -31,4 +31,19 @@
 .plane{display:inline-block;margin-left:10px;vertical-align:middle}
 .anim .fly .plane{animation:fly 1.2s cubic-bezier(.5,0,.7,1) forwards}
 @keyframes fly{30%{translate:-6px 4px;rotate:-8deg}100%{translate:260px -160px;rotate:-25deg;opacity:0}}
-@media (prefers-reduced-motion:reduce){#flip{display:none}}
+@media (prefers-reduced-motion:reduce){#flip{display:none}.marquee-track{animation:none!important}}
+.marquee{width:100%;overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;gap:20px;align-items:center;width:max-content;animation:marquee 48s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+nav .menu{display:inline-flex!important;cursor:pointer;order:3}
+@media (min-width:641px){
+  nav .navlinks{order:2;margin-left:auto;max-width:0;opacity:0;overflow:hidden;pointer-events:none;transform:translateX(24px);flex-wrap:nowrap!important;padding:6px 0;transition:max-width .45s cubic-bezier(.2,.9,.3,1.1),opacity .3s ease,transform .4s cubic-bezier(.2,.9,.3,1.1)}
+  nav .navlinks.open{max-width:640px;opacity:1;pointer-events:auto;transform:translateX(0);padding:6px 8px}
+}
+@media (max-width:640px){
+  nav .navlinks{order:4;width:100%}
+  nav .navlinks.open{display:flex!important;animation:slideDown .3s ease-out both}
+}
+@keyframes slideDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){nav .navlinks,nav .navlinks.open{transition:none!important;animation:none!important}}
