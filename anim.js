@@ -48,7 +48,7 @@ if(motion){
   const first=document.querySelector('section');
   const items=[...$$('section').filter(s=>s!==first&&!s.querySelector('.card')),...$$('.card')];
   items.forEach((e,k)=>{e.classList.add('rv');e.style.setProperty('--r',(k%2?1.5:-1.5)+'deg');});
-  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.1});
+  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:0,rootMargin:'0px 0px -40px 0px'});
   items.forEach(e=>io.observe(e));
   const dio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');dio.unobserve(x.target);}}),{threshold:1});
   $$('.doodle').forEach(d=>dio.observe(d));

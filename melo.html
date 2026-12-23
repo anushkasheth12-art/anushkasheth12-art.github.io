@@ -16,7 +16,8 @@
     <style>
         body {
             margin: 0;
-            background: #F7F5F0
+            background: #F7F5F0;
+            overflow-x: clip
         }
 
         a {
@@ -102,6 +103,46 @@
             .pad {
                 padding: 22px !important
             }
+
+            nav {
+                padding: 12px 0 !important
+            }
+
+            nav .navlinks.open {
+                gap: 8px !important;
+                padding-bottom: 12px;
+                border-bottom: 1px dashed rgba(29, 42, 51, .18)
+            }
+
+            .rimg {
+                height: auto !important;
+                aspect-ratio: 4 / 3
+            }
+
+            .sp {
+                padding: 40px 0 !important;
+                gap: 24px !important
+            }
+
+            .sp-tight {
+                padding: 16px 0 40px !important
+            }
+
+            .cta {
+                padding: 48px 0 !important
+            }
+
+            .eyebrow {
+                font-size: 22px !important
+            }
+
+            .pager-title {
+                font-size: 22px !important
+            }
+
+            .scribble {
+                width: min(55%, 240px) !important
+            }
         }
     </style>
     <link rel="stylesheet" href="anim.css">
@@ -141,7 +182,7 @@
             </p>
             <section
                 style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding:32px 0 48px">
-                <p class="hand" style="margin:0;font-size:30px;color:#2F6F9C">project 04 · product semantics</p>
+                <p class="hand eyebrow" style="margin:0;font-size:30px;color:#2F6F9C">project 04 · product semantics</p>
                 <h1 class="q hxl" style="margin:0;font-size:104px;line-height:.95;color:#3E82B3">Melo</h1>
                 <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-size:14px;font-weight:600">
                     <span
@@ -161,7 +202,7 @@
                 <img src="melo.jpg" alt="Melo mint-green and lilac organic handheld massage gun render"
                     style="width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center;display:block"></div>
 
-            <section class="g2"
+            <section class="g2 sp"
                 style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding:88px 0 56px">
                 <div class="pad"
                     style="background:#FFE27A;padding:32px;transform:rotate(-1deg);box-shadow:0 6px 18px rgba(29,42,51,.10)">
@@ -181,9 +222,9 @@
                 </div>
             </section>
 
-            <section class="g2"
+            <section class="g2 sp-tight"
                 style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:24px 0 72px">
-                <div style="padding:28px;border:1.5px solid #1D2A33;border-radius:18px;background:#FFFFFF">
+                <div class="pad" style="padding:28px;border:1.5px solid #1D2A33;border-radius:18px;background:#FFFFFF">
                     <p class="hand" style="margin:0 0 12px;font-size:28px;color:#5B6B76">existing product keywords</p>
                     <div style="display:flex;flex-wrap:wrap;gap:8px">
                         <span
@@ -203,7 +244,7 @@
                             style="padding:8px 14px;background:#F7F5F0;border:1.5px solid #9AAAB5;border-radius:999px;font-size:14px">Geometric</span>
                     </div>
                 </div>
-                <div style="padding:28px;border:1.5px solid #1D2A33;border-radius:18px;background:#FFFFFF">
+                <div class="pad" style="padding:28px;border:1.5px solid #1D2A33;border-radius:18px;background:#FFFFFF">
                     <p class="hand" style="margin:0 0 12px;font-size:28px;color:#2F6F9C">opposite keywords (Melo)</p>
                     <div style="display:flex;flex-wrap:wrap;gap:8px">
                         <span
@@ -225,45 +266,45 @@
                 </div>
             </section>
 
-            <section style="display:flex;flex-direction:column;gap:20px;padding:24px 0 64px">
+            <section class="sp-tight" style="display:flex;flex-direction:column;gap:20px;padding:24px 0 64px">
                 <div style="display:flex;flex-direction:column;gap:6px">
                     <h2 class="q hm" style="margin:0;font-size:36px">Form Exploration</h2>
                     <p class="hand" style="margin:0;font-size:26px;color:#2F6F9C">silhouette studies &amp; selected organic form</p>
                 </div>
                 <div style="background:#FFFFFF;padding:16px;box-shadow:0 10px 30px rgba(29,42,51,.10);transform:rotate(-.4deg)">
-                    <img src="melo-form-exploration.jpg" alt="Melo form exploration sketches with the selected organic silhouette highlighted" loading="lazy" style="width:100%;height:auto;display:block">
+                    <a href="melo-form-exploration.jpg" target="_blank" rel="noopener" aria-label="View full-size form exploration sketches" style="display:block"><img src="melo-form-exploration.jpg" alt="Melo form exploration sketches with the selected organic silhouette highlighted" loading="lazy" style="width:100%;height:auto;display:block"></a>
                 </div>
             </section>
 
-            <section style="display:flex;flex-direction:column;gap:24px;padding:24px 0 72px">
+            <section class="sp-tight" style="display:flex;flex-direction:column;gap:24px;padding:24px 0 72px">
                 <div style="display:flex;flex-direction:column;gap:6px">
                     <h2 class="q hm" style="margin:0;font-size:36px">Final Renders</h2>
                     <p class="hand" style="margin:0;font-size:26px;color:#2F6F9C">ergonomics, attachments &amp; surface details</p>
                 </div>
                 <div class="g2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px">
                     <figure style="margin:0;background:#FFFFFF;padding:14px 14px 18px;box-shadow:0 8px 22px rgba(29,42,51,.10);transform:rotate(-.6deg);display:flex;flex-direction:column;gap:12px">
-                        <img src="melo-in-hand.jpg" alt="Melo held in hand showing power button, plus and minus controls, and LED indicators" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
+                        <img class="rimg" src="melo-in-hand.jpg" alt="Melo held in hand showing power button, plus and minus controls, and LED indicators" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
                         <figcaption style="display:flex;flex-direction:column;gap:4px;padding:0 4px">
                             <span class="q" style="font-size:18px;color:#1D2A33">Ergonomic Grip &amp; Controls</span>
                             <span style="font-size:14px;line-height:1.5;color:#3C4A54">Tactile power button, +/- intensity controls, and three-dot level indicator positioned for natural thumb reach.</span>
                         </figcaption>
                     </figure>
                     <figure style="margin:0;background:#FFFFFF;padding:14px 14px 18px;box-shadow:0 8px 22px rgba(29,42,51,.10);transform:rotate(.6deg);display:flex;flex-direction:column;gap:12px">
-                        <img src="melo-attachments.jpg" alt="Melo on a stone pedestal with four interchangeable lilac silicone massage heads" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
+                        <img class="rimg" src="melo-attachments.jpg" alt="Melo on a stone pedestal with four interchangeable lilac silicone massage heads" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
                         <figcaption style="display:flex;flex-direction:column;gap:4px;padding:0 4px">
                             <span class="q" style="font-size:18px;color:#1D2A33">Interchangeable Massage Heads</span>
                             <span style="font-size:14px;line-height:1.5;color:#3C4A54">Four soft-touch lilac attachments designed for targeted muscle groups and gentle surface contact.</span>
                         </figcaption>
                     </figure>
                     <figure style="margin:0;background:#FFFFFF;padding:14px 14px 18px;box-shadow:0 8px 22px rgba(29,42,51,.10);transform:rotate(.5deg);display:flex;flex-direction:column;gap:12px">
-                        <img src="melo-back-view.png" alt="Rear view of Melo showing the sculpted mint body and gradient dome heads" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
+                        <img class="rimg" src="melo-back-view.png" alt="Rear view of Melo showing the sculpted mint body and gradient dome heads" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
                         <figcaption style="display:flex;flex-direction:column;gap:4px;padding:0 4px">
                             <span class="q" style="font-size:18px;color:#1D2A33">Rear Profile &amp; Balance</span>
                             <span style="font-size:14px;line-height:1.5;color:#3C4A54">Continuous organic curvature with a wide, stable base and subtle recessed rear detail.</span>
                         </figcaption>
                     </figure>
                     <figure style="margin:0;background:#FFFFFF;padding:14px 14px 18px;box-shadow:0 8px 22px rgba(29,42,51,.10);transform:rotate(-.5deg);display:flex;flex-direction:column;gap:12px">
-                        <img src="melo-charging-pins.png" alt="Close-up of the recessed four-pin gold magnetic charging port on the base of Melo" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
+                        <img class="rimg" src="melo-charging-pins.png" alt="Close-up of the recessed four-pin gold magnetic charging port on the base of Melo" loading="lazy" style="width:100%;height:360px;object-fit:contain;background:#F3EFE6;display:block">
                         <figcaption style="display:flex;flex-direction:column;gap:4px;padding:0 4px">
                             <span class="q" style="font-size:18px;color:#1D2A33">Base Charging Interface</span>
                             <span style="font-size:14px;line-height:1.5;color:#3C4A54">Flush-recessed 4-pin gold magnetic contact nestled cleanly into the matte underside.</span>
@@ -272,7 +313,7 @@
                 </div>
             </section>
 
-            <section style="display:grid;max-width:760px;padding:24px 0 72px;gap:20px">
+            <section class="sp-tight" style="display:grid;max-width:760px;padding:24px 0 72px;gap:20px">
                 <div class="pad"
                     style="background:#FFE27A;padding:32px;transform:rotate(1deg);box-shadow:0 6px 18px rgba(29,42,51,.10)">
                     <p class="hand" style="margin:0 0 8px;font-size:30px">full process board</p>
@@ -286,13 +327,13 @@
 
             <section style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:32px 0 56px">
                 <a href="careshift-assist.html" style="display:flex;flex-direction:column;gap:4px"><span class="hand"
-                        style="font-size:24px;color:#2F6F9C">← previous</span><span class="q"
+                        style="font-size:24px;color:#2F6F9C">← previous</span><span class="q pager-title"
                         style="font-size:28px">CareShift Assist</span></a>
-                <a href="work.html" style="display:flex;flex-direction:column;gap:4px;text-align:right"><span
-                        class="hand" style="font-size:24px;color:#2F6F9C">back to →</span><span class="q"
+                <a href="work.html" style="display:flex;flex-direction:column;gap:4px;text-align:right;margin-left:auto"><span
+                        class="hand" style="font-size:24px;color:#2F6F9C">back to →</span><span class="q pager-title"
                         style="font-size:28px">All work</span></a>
             </section>
-            <section
+            <section class="cta"
                 style="padding:88px 0;border-top:1.5px dashed #9AAAB5;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px">
                 <p class="hand" style="margin:0;font-size:32px;color:#2F6F9C">got an idea?</p>
                 <h2 class="q hxl" style="margin:0;font-size:80px;line-height:1;color:#3E82B3">Let's make something</h2>

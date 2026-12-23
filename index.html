@@ -1,166 +1,457 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anushka Sheth — Product Designer</title>
-<meta name="claude:search" content="A playful sketchbook-style portfolio website for a product design student, with hand-drawn pill navigation, polaroid photos and project case studies. Pages cover home, work, a case study, about and contact.">
-<meta name="description" content="Anushka Sheth, Product Design student at MIT School of Design, Pune. Industrial and product design portfolio.">
-<link rel="icon" href="anushka.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&amp;family=Caveat:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#F7F5F0}
-a{color:#1D2A33;text-decoration:none}a:hover{color:#2F6F9C}
-.hand{font-family:'Caveat',cursive}
-@media (max-width:1100px){.wrap{padding:0 32px!important}.g12{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}.g12 *{grid-column:auto!important;text-align:left!important}.proj-text{display:contents!important}.proj-head{order:1}.proj-media{order:2}.proj-desc{order:3}.peek{order:4}.g4,.g3{grid-template-columns:repeat(2,minmax(0,1fr))!important}.hxl{font-size:clamp(56px,13vw,120px)!important}.collage{height:460px!important;max-width:560px;width:100%}}
-@media (max-width:640px){.wrap{padding:0 20px!important}.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)!important}.hxl{font-size:clamp(44px,14vw,64px)!important}.hl{font-size:36px!important}.hm{font-size:28px!important}.navlinks{display:none!important}.navlinks.open{display:flex!important;width:100%;padding-top:8px}.menu{display:inline-flex!important}.tl{grid-template-columns:64px minmax(0,1fr)!important;gap:12px!important}.s220{width:96px!important;height:96px!important}.collage{height:380px!important}.collage div:first-child{width:200px!important}.collage [data-picture-slot]{width:170px!important;height:210px!important;top:170px!important}.pad{padding:22px!important}}
-[data-picture-slot]{text-align:center}
-</style>
-<link rel="stylesheet" href="anim.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anushka Sheth — Product Designer</title>
+    <meta name="claude:search"
+        content="A playful sketchbook-style portfolio website for a product design student, with hand-drawn pill navigation, polaroid photos and project case studies. Pages cover home, work, a case study, about and contact.">
+    <meta name="description"
+        content="Anushka Sheth, Product Design student at MIT School of Design, Pune. Industrial and product design portfolio.">
+    <link rel="icon" href="anushka.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&amp;family=Caveat:wght@500;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: #F7F5F0
+        }
+
+        a {
+            color: #1D2A33;
+            text-decoration: none
+        }
+
+        a:hover {
+            color: #2F6F9C
+        }
+
+        .hand {
+            font-family: 'Caveat', cursive
+        }
+
+        @media (max-width:1100px) {
+            .wrap {
+                padding: 0 32px !important
+            }
+
+            .g12 {
+                grid-template-columns: minmax(0, 1fr) !important;
+                gap: 20px !important
+            }
+
+            .g12 * {
+                grid-column: auto !important;
+                text-align: left !important
+            }
+
+            .proj-text {
+                display: contents !important
+            }
+
+            .proj-head {
+                order: 1
+            }
+
+            .proj-media {
+                order: 2
+            }
+
+            .proj-desc {
+                order: 3
+            }
+
+            .peek {
+                order: 4
+            }
+
+            .g4,
+            .g3 {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important
+            }
+
+            .hxl {
+                font-size: clamp(56px, 13vw, 120px) !important
+            }
+
+            .collage {
+                height: 460px !important;
+                max-width: 560px;
+                width: 100%
+            }
+        }
+
+        @media (max-width:640px) {
+            .wrap {
+                padding: 0 20px !important
+            }
+
+            .g2,
+            .g3,
+            .g4 {
+                grid-template-columns: minmax(0, 1fr) !important
+            }
+
+            .hxl {
+                font-size: clamp(44px, 14vw, 64px) !important
+            }
+
+            .hl {
+                font-size: 36px !important
+            }
+
+            .hm {
+                font-size: 28px !important
+            }
+
+            .navlinks {
+                display: none !important
+            }
+
+            .navlinks.open {
+                display: flex !important;
+                width: 100%;
+                padding-top: 8px
+            }
+
+            .menu {
+                display: inline-flex !important
+            }
+
+            .tl {
+                grid-template-columns: 64px minmax(0, 1fr) !important;
+                gap: 12px !important
+            }
+
+            .s220 {
+                width: 96px !important;
+                height: 96px !important
+            }
+
+            .collage {
+                height: 380px !important
+            }
+
+            .collage div:first-child {
+                width: 200px !important
+            }
+
+            .collage [data-picture-slot] {
+                width: 170px !important;
+                height: 210px !important;
+                top: 170px !important
+            }
+
+            .pad {
+                padding: 22px !important
+            }
+        }
+
+        [data-picture-slot] {
+            text-align: center
+        }
+    </style>
+    <link rel="stylesheet" href="anim.css">
 </head>
+
 <body>
-<div style="background:#F7F5F0;color:#1D2A33;font-family:'Inter',sans-serif;width:100%">
-<div class="wrap" style="max-width:1440px;margin:0 auto;padding:0 56px;box-sizing:border-box">
+    <div style="background:#F7F5F0;color:#1D2A33;font-family:'Inter',sans-serif;width:100%">
+        <div class="wrap" style="max-width:1440px;margin:0 auto;padding:0 56px;box-sizing:border-box">
 
-<nav style="position:sticky;top:0;z-index:100;background:rgba(247,245,240,.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:20px 0">
-<a href="index.html" style="display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border:1.5px solid #1D2A33;border-radius:12px;transform:rotate(-2deg)"><img src="anushka.webp" alt="Anushka Sheth" style="width:36px;height:36px;border-radius:50%;object-fit:cover"><span class="hand" style="font-size:26px">anushka</span></a>
-<button type="button" class="menu" aria-expanded="false" aria-label="Open menu" style="display:none;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid #1D2A33;border-radius:50%;background:#FFFFFF;font:700 16px Quicksand,sans-serif;color:#1D2A33">Menu <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M1 1h16M1 6h16M1 11h16" stroke="#1D2A33" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></button>
-<div class="navlinks" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:'Quicksand',sans-serif;font-weight:700;font-size:16px">
-<a href="index.html" aria-current="page" style="padding:10px 22px;background:#D6E8F4;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-3deg)">Home</a>
-<a href="work.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(2deg)">Works</a>
-<a href="about.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-1deg)">About</a>
-<a href="contact.html" style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(3deg)">Contact</a>
-<a href="AnushkaSheth_Resume_2026.pdf" target="_blank" rel="noopener" class="cv" style="padding:10px 22px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-2deg)">CV</a>
-</div>
-</nav>
+            <nav
+                style="position:sticky;top:0;z-index:100;background:rgba(247,245,240,.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:20px 0">
+                <a href="index.html"
+                    style="display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border:1.5px solid #1D2A33;border-radius:12px;transform:rotate(-2deg)"><img
+                        src="anushka.webp" alt="Anushka Sheth"
+                        style="width:36px;height:36px;border-radius:50%;object-fit:cover"><span class="hand"
+                        style="font-size:26px">anushka</span></a>
+                <button type="button" class="menu" aria-expanded="false" aria-label="Open menu"
+                    style="display:none;align-items:center;gap:8px;padding:10px 20px;border:1.5px solid #1D2A33;border-radius:50%;background:#FFFFFF;font:700 16px Quicksand,sans-serif;color:#1D2A33">Menu
+                    <svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true">
+                        <path d="M1 1h16M1 6h16M1 11h16" stroke="#1D2A33" stroke-width="1.8" stroke-linecap="round"
+                            fill="none" />
+                    </svg></button>
+                <div class="navlinks"
+                    style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-family:'Quicksand',sans-serif;font-weight:700;font-size:16px">
+                    <a href="index.html" aria-current="page"
+                        style="padding:10px 22px;background:#D6E8F4;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-3deg)">Home</a>
+                    <a href="work.html"
+                        style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(2deg)">Works</a>
+                    <a href="about.html"
+                        style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-1deg)">About</a>
+                    <a href="contact.html"
+                        style="padding:10px 22px;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(3deg)">Contact</a>
+                    <a href="AnushkaSheth_Resume_2026.pdf" target="_blank" rel="noopener" class="cv"
+                        style="padding:10px 22px;background:#FFE27A;border:1.5px solid #1D2A33;border-radius:50%;transform:rotate(-2deg)">CV</a>
+                </div>
+            </nav>
 
-<section style="position:relative;padding:40px 0 80px;text-align:center">
-<h1 class="hxl" style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:200px;line-height:.9;letter-spacing:-.03em;color:#3E82B3">Industrial<br>Designer</h1>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:56px;margin-top:48px"><div style="transform:rotate(6deg);width:220px;padding:10px 10px 36px;background:#FFFFFF;box-shadow:0 8px 24px rgba(29,42,51,.12)">
-<img src="anushka-portrait.jpg" alt="Anushka Sheth" style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
-<p class="hand" style="margin:8px 0 0;font-size:24px;text-align:center">that's me!</p>
-</div>
-<div style="display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;max-width:640px">
-<p class="hand hm" style="margin:0;font-size:40px">Hi, nice to meet you!</p>
-<h2 class="hl" style="margin:0;font-family:'Quicksand',sans-serif;font-size:56px;font-weight:700">I'm Anushka</h2>
-<p style="margin:0;font-size:20px;line-height:1.55;max-width:640px;color:#3C4A54">A final-year Product Design student who likes solving real-world problems through human-centered design. I try to create functional, intuitive solutions that make things work better for people. Always ready to learn, explore, and grow through new experiences.</p>
-</div>
-</div>
-</section>
+            <section style="position:relative;padding:40px 0 80px;text-align:center">
+                <h1 class="hxl"
+                    style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:200px;line-height:.9;letter-spacing:-.03em;color:#3E82B3">
+                    Industrial<br>Designer</h1>
+                <div
+                    style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:56px;margin-top:48px">
+                    <div
+                        style="transform:rotate(6deg);width:220px;padding:10px 10px 36px;background:#FFFFFF;box-shadow:0 8px 24px rgba(29,42,51,.12)">
+                        <img src="anushka-portrait.jpg" alt="Anushka Sheth"
+                            style="width:100%;aspect-ratio:1;object-fit:cover;display:block">
+                        <p class="hand" style="margin:8px 0 0;font-size:24px;text-align:center">that's me!</p>
+                    </div>
+                    <div
+                        style="display:flex;flex-direction:column;align-items:flex-start;gap:12px;text-align:left;max-width:640px">
+                        <p class="hand hm" style="margin:0;font-size:40px">Hi, nice to meet you!</p>
+                        <h2 class="hl"
+                            style="margin:0;font-family:'Quicksand',sans-serif;font-size:56px;font-weight:700">I'm
+                            Anushka</h2>
+                        <p style="margin:0;font-size:20px;line-height:1.55;max-width:640px;color:#3C4A54">A final-year
+                            Product Design student who likes solving real-world problems through human-centered design.
+                            I try to create functional, intuitive solutions that make things work better for people.
+                            Always ready to learn, explore, and grow through new experiences.</p>
+                    </div>
+                </div>
+            </section>
 
-<section id="work" style="display:flex;flex-direction:column;gap:96px;padding:40px 0 80px">
+            <section id="work" style="display:flex;flex-direction:column;gap:96px;padding:40px 0 80px">
 
-<a class="g12" href="careshift-assist.html" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
-<div class="proj-media" style="grid-column:span 7;transform:rotate(-1.5deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)"><img src="Portfolio%20website/Project%20PDFS/Care%20shift%20assit/Make%20an%20appropriate%20surrounding%20in%20the%20given%20image%20by%20placing%20the%20hospital%20bed%20inside%20a%20clean,%20moder%20(1).png" alt="CareShift Assist inflatable patient-turning mattress in use" loading="lazy" style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center"></div>
-<div class="proj-text" style="grid-column:span 5;display:flex;flex-direction:column;gap:12px">
-<div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
-<h3 class="hl" style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">CareShift Assist</h3>
-<p style="margin:0;font-weight:600;font-size:15px">Healthcare product · Group project · 5 weeks</p>
-</div>
-<p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">A single-caregiver inflatable patient repositioning system designed to prevent pressure ulcers, improve comfort, and reduce caregiver strain.</p>
-</div>
-</a>
+                <a class="g12" href="careshift-assist.html"
+                    style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
+                    <div class="proj-media"
+                        style="grid-column:span 7;transform:rotate(-1.5deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)">
+                        <img src="Portfolio%20website/Project%20PDFS/Care%20shift%20assit/Make%20an%20appropriate%20surrounding%20in%20the%20given%20image%20by%20placing%20the%20hospital%20bed%20inside%20a%20clean,%20moder%20(1).png"
+                            alt="CareShift Assist inflatable patient-turning mattress in use" loading="lazy"
+                            style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center">
+                    </div>
+                    <div class="proj-text" style="grid-column:span 5;display:flex;flex-direction:column;gap:12px">
+                        <div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
+                            <h3 class="hl"
+                                style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">
+                                CareShift Assist</h3>
+                            <p style="margin:0;font-weight:600;font-size:15px">Healthcare product · Group project · 5
+                                weeks</p>
+                        </div>
+                        <p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">A
+                            single-caregiver inflatable patient repositioning system designed to prevent pressure
+                            ulcers, improve comfort, and reduce caregiver strain.</p>
+                    </div>
+                </a>
 
-<a class="g12" href="buckle-reimagined.html" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
-<div class="proj-text" style="grid-column:span 5;display:flex;flex-direction:column;gap:12px;text-align:right">
-<div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
-<h3 class="hl" style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">Buckle Reimagined</h3>
-<p style="margin:0;font-weight:600;font-size:15px">Form &amp; ergonomics · Individual · 1 week</p>
-</div>
-<p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">Reimagining how an airplane seat belt buckle can express its release function using only its form, without relying on symbols or text.</p>
-</div>
-<div class="proj-media" style="grid-column:span 7;transform:rotate(1.5deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)"><img src="Portfolio%20website/Project%20PDFS/Melo/Add%20insertion%20buckle%20from%20the%20left%20side%20of%20the%20image%20where%20lift%20was%20written%20earlier,%20matching%20the%20ex.png" alt="Redesigned sage-green airplane seatbelt buckle" loading="lazy" style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center"></div>
-</a>
+                <a class="g12" href="buckle-reimagined.html"
+                    style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
+                    <div class="proj-text"
+                        style="grid-column:span 5;display:flex;flex-direction:column;gap:12px;text-align:right">
+                        <div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
+                            <h3 class="hl"
+                                style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">
+                                Buckle Reimagined</h3>
+                            <p style="margin:0;font-weight:600;font-size:15px">Form &amp; ergonomics · Individual · 1
+                                week</p>
+                        </div>
+                        <p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">Reimagining
+                            how an airplane seat belt buckle can express its release function using only its form,
+                            without relying on symbols or text.</p>
+                    </div>
+                    <div class="proj-media"
+                        style="grid-column:span 7;transform:rotate(1.5deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)">
+                        <img src="Portfolio%20website/Project%20PDFS/Melo/Add%20insertion%20buckle%20from%20the%20left%20side%20of%20the%20image%20where%20lift%20was%20written%20earlier,%20matching%20the%20ex.png"
+                            alt="Redesigned sage-green airplane seatbelt buckle" loading="lazy"
+                            style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center">
+                    </div>
+                </a>
 
-<a class="g12" href="cmf-luxury-yachts.html" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
-<div class="proj-media" style="grid-column:span 7;transform:rotate(-1deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)"><img src="coral-carnival.jpg" alt="Pastel kids cruiser yacht with sea-creature graphics" loading="lazy" style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center"></div>
-<div class="proj-text" style="grid-column:span 5;display:flex;flex-direction:column;gap:12px">
-<div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
-<h3 class="hl" style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">CMF — Luxury yachts</h3>
-<p style="margin:0;font-weight:600;font-size:15px">CMF · Dual project · 2 weeks</p>
-</div>
-<p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">Three onboard themes: Coral Carnival, Royal Indian Heritage and Tessera.</p>
-</div>
-</a>
+                <a class="g12" href="cmf-luxury-yachts.html"
+                    style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
+                    <div class="proj-media"
+                        style="grid-column:span 7;transform:rotate(-1deg);background:#FFFFFF;padding:14px;box-shadow:0 10px 30px rgba(29,42,51,.10)">
+                        <img src="coral-carnival.jpg" alt="Pastel kids cruiser yacht with sea-creature graphics"
+                            loading="lazy"
+                            style="width:100%;aspect-ratio:16/10;background:#E3EEF5;display:block;object-fit:cover;object-position:center">
+                    </div>
+                    <div class="proj-text" style="grid-column:span 5;display:flex;flex-direction:column;gap:12px">
+                        <div class="proj-head" style="display:flex;flex-direction:column;gap:8px">
+                            <h3 class="hl"
+                                style="margin:0;font-family:'Quicksand',sans-serif;font-size:48px;line-height:1.05">CMF
+                                — Luxury yachts</h3>
+                            <p style="margin:0;font-weight:600;font-size:15px">CMF · Dual project · 2 weeks</p>
+                        </div>
+                        <p class="proj-desc" style="margin:0;font-size:17px;line-height:1.55;color:#3C4A54">Three
+                            onboard themes: Coral Carnival, Royal Indian Heritage and Tessera.</p>
+                    </div>
+                </a>
 
-<a href="work.html" style="display:flex;flex-direction:column;align-items:center;gap:16px">
-<div class="marquee" aria-label="Miscellaneous design renders and sketches">
-<div class="marquee-track">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Alarm%201.79.jpg" alt="Alarm clock 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Book%20shelf%20.55.jpg" alt="Bookshelf 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/D%20S%201.png" alt="Digital sketching study 1" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Digital%20skeching.png" alt="Digital sketching" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/E%20c%201.51.jpg" alt="Product concept 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Head%20phone.76.jpg" alt="Headphones 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/L%201.40.jpg" alt="Lamp 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%201.png" alt="Photoshop render 1" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%202.png" alt="Photoshop render 2" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Photoshop%20render.png" alt="Photoshop product render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%201.png" alt="Rhino 3D model 1" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%202.png" alt="Rhino 3D model 2" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Rhino%20Model.png" alt="Rhino 3D model" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/sofa%201.61.jpg" alt="Sofa 3D render" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.35.jpeg" alt="Miscellaneous design study 1" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.36.jpeg" alt="Miscellaneous design study 2" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Alarm%201.79.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Book%20shelf%20.55.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/D%20S%201.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Digital%20skeching.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/E%20c%201.51.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Head%20phone.76.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/L%201.40.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%201.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%202.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Photoshop%20render.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%201.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%202.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/Rhino%20Model.png" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/sofa%201.61.jpg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.35.jpeg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
-<img class="s220" src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.36.jpeg" alt="" aria-hidden="true" loading="lazy" style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
-</div>
-</div>
-<h3 class="hm" style="margin:0;font-family:'Quicksand',sans-serif;font-size:40px">Miscellaneous</h3>
-<p class="hand" style="margin:0;font-size:28px;color:#2F6F9C">a creative place to end on</p>
-</a>
-</section>
+                <a href="work.html" style="display:flex;flex-direction:column;align-items:center;gap:16px">
+                    <div class="marquee" aria-label="Miscellaneous design renders and sketches">
+                        <div class="marquee-track">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Alarm%201.79.jpg"
+                                alt="Alarm clock 3D render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Book%20shelf%20.55.jpg"
+                                alt="Bookshelf 3D render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/D%20S%201.png"
+                                alt="Digital sketching study 1" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Digital%20skeching.png"
+                                alt="Digital sketching" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/E%20c%201.51.jpg"
+                                alt="Product concept 3D render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Head%20phone.76.jpg"
+                                alt="Headphones 3D render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/L%201.40.jpg" alt="Lamp 3D render"
+                                loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%201.png"
+                                alt="Photoshop render 1" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%202.png"
+                                alt="Photoshop render 2" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Photoshop%20render.png"
+                                alt="Photoshop product render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%201.png"
+                                alt="Rhino 3D model 1" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%202.png"
+                                alt="Rhino 3D model 2" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Rhino%20Model.png"
+                                alt="Rhino 3D model" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/sofa%201.61.jpg"
+                                alt="Sofa 3D render" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
+                            <img class="s220"
+                                src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.35.jpeg"
+                                alt="Miscellaneous design study 1" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220"
+                                src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.36.jpeg"
+                                alt="Miscellaneous design study 2" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Alarm%201.79.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Book%20shelf%20.55.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/D%20S%201.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Digital%20skeching.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);mix-blend-mode:multiply;display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/E%20c%201.51.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Head%20phone.76.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/L%201.40.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%201.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/P%20R%202.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Photoshop%20render.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%201.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/R%20M%202.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/Rhino%20Model.png" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220" src="Portfolio%20website/Miscellaneous/sofa%201.61.jpg" alt=""
+                                aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1deg);display:block;flex-shrink:0">
+                            <img class="s220"
+                                src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.35.jpeg"
+                                alt="" aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(1.5deg);display:block;flex-shrink:0">
+                            <img class="s220"
+                                src="Portfolio%20website/Miscellaneous/WhatsApp%20Image%202026-12-22%20at%2019.58.36.jpeg"
+                                alt="" aria-hidden="true" loading="lazy"
+                                style="width:280px;height:210px;object-fit:cover;transform:rotate(-1.5deg);display:block;flex-shrink:0">
+                        </div>
+                    </div>
+                    <h3 class="hm" style="margin:0;font-family:'Quicksand',sans-serif;font-size:40px">Miscellaneous</h3>
+                    <p class="hand" style="margin:0;font-size:28px;color:#2F6F9C">a creative place to end on</p>
+                </a>
+            </section>
 
-<div style="display:flex;justify-content:center;padding:0 0 96px"><a href="work.html" style="padding:18px 40px;border:2px solid #1D2A33;border-radius:50%;font-family:'Quicksand',sans-serif;font-weight:700;font-size:22px;transform:rotate(-2deg)">see all works →</a></div>
+            <div style="display:flex;justify-content:center;padding:0 0 96px"><a href="work.html"
+                    style="padding:18px 40px;border:2px solid #1D2A33;border-radius:50%;font-family:'Quicksand',sans-serif;font-weight:700;font-size:22px;transform:rotate(-2deg)">see
+                    all works →</a></div>
 
-<section class="g2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding:80px 0;border-top:1.5px dashed #9AAAB5">
-<div style="display:flex;flex-direction:column;gap:16px">
-<p class="hand" style="margin:0;font-size:32px;color:#2F6F9C">what I believe</p>
-<p class="hm" style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:44px;line-height:1.15">Good design should reduce confusion, not add to it.</p>
-</div>
-<div style="display:flex;flex-direction:column;gap:14px;align-self:end">
-<p style="margin:0;font-size:18px;line-height:1.6;color:#3C4A54">Understand the people and context → explore ideas and forms → prototype and test → refine for clarity and usability.</p>
-<p class="hand" style="margin:4px 0 0;font-size:26px;color:#2F6F9C">tools I'm skilled at</p>
-<div style="display:flex;flex-wrap:wrap;gap:10px;font-size:14px;font-weight:500"><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Figma</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Rhino</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">SolidWorks</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Blender</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">KeyShot</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Photoshop</span><span style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Illustrator</span></div>
-<a href="about.html" class="hand" style="font-size:28px;color:#2F6F9C">more about me →</a>
-</div>
-</section>
+            <section class="g2"
+                style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding:80px 0;border-top:1.5px dashed #9AAAB5">
+                <div style="display:flex;flex-direction:column;gap:16px">
+                    <p class="hand" style="margin:0;font-size:32px;color:#2F6F9C">what I believe</p>
+                    <p class="hm"
+                        style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:44px;line-height:1.15">
+                        Good design should reduce confusion, not add to it.</p>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:14px;align-self:end">
+                    <p style="margin:0;font-size:18px;line-height:1.6;color:#3C4A54">Understand the people and context →
+                        explore ideas and forms → prototype and test → refine for clarity and usability.</p>
+                    <p class="hand" style="margin:4px 0 0;font-size:26px;color:#2F6F9C">tools I'm skilled at</p>
+                    <div style="display:flex;flex-wrap:wrap;gap:10px;font-size:14px;font-weight:500"><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Figma</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Rhino</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">SolidWorks</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Blender</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">KeyShot</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Photoshop</span><span
+                            style="padding:8px 14px;background:#FFFFFF;border:1.5px solid #1D2A33;border-radius:999px">Illustrator</span>
+                    </div>
+                    <a href="about.html" class="hand" style="font-size:28px;color:#2F6F9C">more about me →</a>
+                </div>
+            </section>
 
-<section id="contact" style="padding:96px 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px">
-<h2 class="hxl" style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:120px;line-height:.95;color:#3E82B3">Let's make<br>something</h2>
-<p style="margin:0;font-size:19px;color:#3C4A54">Projects, collaborations, internships: I'd be happy to hear from you.</p>
-<a href="mailto:anushkasheth12@gmail.com" style="padding:20px 48px;background:#1D2A33;color:#F7F5F0;border-radius:999px;font-weight:600;font-size:20px">anushkasheth12@gmail.com</a>
-</section>
+            <section id="contact"
+                style="padding:96px 0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px">
+                <h2 class="hxl"
+                    style="margin:0;font-family:'Quicksand',sans-serif;font-weight:700;font-size:120px;line-height:.95;color:#3E82B3">
+                    Let's make<br>something</h2>
+                <p style="margin:0;font-size:19px;color:#3C4A54">Projects, collaborations, internships: I'd be happy to
+                    hear from you.</p>
+                <a href="mailto:anushkasheth12@gmail.com"
+                    style="padding:14px 28px;background:#1D2A33;color:#F7F5F0;border-radius:999px;font-weight:600;font-size:16px">anushkasheth12@gmail.com</a>
+            </section>
 
-<footer style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:32px 0 48px;border-top:1.5px dashed #9AAAB5;font-size:15px">
-<span class="hand" style="font-size:28px">anushka</span>
-<div style="display:flex;gap:24px;flex-wrap:wrap"><a href="https://www.behance.net/anushkasheth3" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/in/anushka-sheth-344232326" target="_blank" rel="noopener">LinkedIn</a></div>
-<span>Pune, India · <span class="ist">IST</span> · ©2026</span>
-</footer>
+            <footer
+                style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:32px 0 48px;border-top:1.5px dashed #9AAAB5;font-size:15px">
+                <span class="hand" style="font-size:28px">anushka</span>
+                <div style="display:flex;gap:24px;flex-wrap:wrap"><a href="https://www.behance.net/anushkasheth3"
+                        target="_blank" rel="noopener">Behance</a><a
+                        href="https://www.linkedin.com/in/anushka-sheth-344232326" target="_blank"
+                        rel="noopener">LinkedIn</a></div>
+                <span>Pune, India · <span class="ist">IST</span> · ©2026</span>
+            </footer>
 
-</div>
-</div>
-<script>
-document.querySelectorAll('form[action^="mailto:"]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var b='From: '+d.get('name')+' <'+d.get('email')+'>\n\n'+d.get('message');location.href='mailto:anushkasheth12@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+d.get('name'))+'&body='+encodeURIComponent(b);var n=f.querySelector('.sent');if(!n){n=document.createElement('p');n.className='sent hand';n.style.cssText='margin:0;font-size:22px;color:#2F6F9C';f.appendChild(n);}n.textContent='Opening your email app. If nothing opens, write to anushkasheth12@gmail.com';});});
-document.querySelectorAll('.ist').forEach(function(e){e.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'})+' IST';});
-var fb=document.querySelectorAll('[data-filter]');fb.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.filter;fb.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on);x.style.background=on?'#1D2A33':'#FFFFFF';x.style.color=on?'#F7F5F0':'#1D2A33';});document.querySelectorAll('[data-cat]').forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});});});
-document.querySelectorAll('.menu').forEach(function(b){b.addEventListener('click',function(){var n=b.closest('nav').querySelector('.navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});});
-</script>
-<script src="anim.js"></script>
+        </div>
+    </div>
+    <script>
+        document.querySelectorAll('form[action^="mailto:"]').forEach(function (f) { f.addEventListener('submit', function (e) { e.preventDefault(); var d = new FormData(f); var b = 'From: ' + d.get('name') + ' <' + d.get('email') + '>\n\n' + d.get('message'); location.href = 'mailto:anushkasheth12@gmail.com?subject=' + encodeURIComponent('Portfolio enquiry from ' + d.get('name')) + '&body=' + encodeURIComponent(b); var n = f.querySelector('.sent'); if (!n) { n = document.createElement('p'); n.className = 'sent hand'; n.style.cssText = 'margin:0;font-size:22px;color:#2F6F9C'; f.appendChild(n); } n.textContent = 'Opening your email app. If nothing opens, write to anushkasheth12@gmail.com'; }); });
+        document.querySelectorAll('.ist').forEach(function (e) { e.textContent = new Date().toLocaleTimeString('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit' }) + ' IST'; });
+        var fb = document.querySelectorAll('[data-filter]'); fb.forEach(function (b) { b.addEventListener('click', function () { var f = b.dataset.filter; fb.forEach(function (x) { var on = x === b; x.setAttribute('aria-pressed', on); x.style.background = on ? '#1D2A33' : '#FFFFFF'; x.style.color = on ? '#F7F5F0' : '#1D2A33'; }); document.querySelectorAll('[data-cat]').forEach(function (c) { c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none'; }); }); });
+        document.querySelectorAll('.menu').forEach(function (b) { b.addEventListener('click', function () { var n = b.closest('nav').querySelector('.navlinks'); var o = n.classList.toggle('open'); b.setAttribute('aria-expanded', o); }); });
+    </script>
+    <script src="anim.js"></script>
 </body>
+
 </html>
